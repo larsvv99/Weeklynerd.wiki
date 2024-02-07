@@ -31,8 +31,8 @@ background: green;
 `input: focus{
 outline: none;
 outline-color: transparant;
-`
 }
+`
 Dit hoef je niet meer te gebruiken
 
 
@@ -45,16 +45,62 @@ outline-offset: 2px;
 
 ## Datalist
 
-`<input list="frameworks"/>
+<input list="frameworks"/>
 <datalist id="frameworks">
 <option>optie1</option>
 <option>optie2</option>
 <option>optie3</option>
 <option>optie4</option>
 <option>optie5</option>
-</datalist>`
+</datalist>
+
+`<input type="color">`
+
 `input{
 color-scheme: dark;`
+
+## In-page transitions
+`html {
+ scroll-behavior: smooth
+}`
+
+De browser doet hier al het werk voor je. Voorheen met jQuery moest dat de hele tijd worden berekend en als je computer dan te sloom was deed die het niet. De animatie ziet er met deze code eigenlijk altijd goed uit.
+
+Dit is ook weer beschikbaar in JS
+`behavior: smooth`
+
+### Accessibility
+Voor de mensen die gevoelig zijn voor beweging wil je dit uitzetten.
+
+`@media
+(
+prefers-reduced-motion:
+no-preference
+) {html{
+scroll-behavior: smooth;
+}
+}`
+
+`#mytarget{
+scroll-margin-top: 100px;}`
+
+om te zorgen dat je header niet boven een H-element komt bijvoorbeeld.
+
+`#my-target:target{
+outline: 10px solid deeppink;
+transition: 1s eade-in-out outline;
+}`
+
+`div{
+position:relative;
+}`
+
+`div>.sticky{
+position: sticky;
+top: 50%;
+}`
+
+
 
 
 
