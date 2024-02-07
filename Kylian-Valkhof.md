@@ -129,9 +129,9 @@ scroll-snap-align: start;
 
 `<details>`
 
-`<summary>Here is my title</summary>`
+`<summary> Here is my title </summary>`
 
-`<p>Here is my paragraph</p>`
+`<p> Here is my paragraph </p>`
 
 `</details>`
 
