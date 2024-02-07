@@ -100,8 +100,36 @@ position: sticky;
 top: 50%;
 }`
 
+Hierdoor beweegt een element mee totdat het punt wordt bereikt.
 
+## Caroussels
 
+<div class="scroller">
+<div class="option1">1</div>
+<div class="option2">2</div>
+<div class="option3">3</div>
+</div>
+
+`.scroller{
+scroll-snap-type: x mandatory;
+}`
+
+`.scroller div{
+scroll-snap-align: start;
+}`
+
+Adam argyle oh snap!
+
+## Accordions and models
+
+`<details>
+<summary>Here is my title</summary>
+<p>Here is my paragraph</p>
+</details>`
+
+Handig om de summary een hover te geven om duidelijkheid te creëren dat er op geklikt kan worden.
+
+## <dialog>
 
 
 
