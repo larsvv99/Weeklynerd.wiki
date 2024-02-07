@@ -104,11 +104,16 @@ Hierdoor beweegt een element mee totdat het punt wordt bereikt.
 
 ## Caroussels
 
-<div class="scroller">
-<div class="option1">1</div>
-<div class="option2">2</div>
-<div class="option3">3</div>
-</div>
+`<div class="scroller">`
+
+`<div class="option1"> 1 </div>`
+
+`<div class="option2"> 2 </div>`
+
+`<div class="option3"> 3 </div>`
+
+`</div>`
+
 
 `.scroller{
 scroll-snap-type: x mandatory;
@@ -118,18 +123,23 @@ scroll-snap-type: x mandatory;
 scroll-snap-align: start;
 }`
 
-Adam argyle oh snap!
+### Adam argyle oh snap!
 
 ## Accordions and models
 
-`<details>
-<summary>Here is my title</summary>
-<p>Here is my paragraph</p>
-</details>`
+`<details>`
+
+`<summary>Here is my title</summary>`
+
+`<p>Here is my paragraph</p>`
+
+`</details>`
 
 Handig om de summary een hover te geven om duidelijkheid te creëren dat er op geklikt kan worden.
 
-## <dialog>
+## `<dialog>`
+
+Heeft een klein beetje JS nodig om ze te tonen. Dialog is een nieuwe element in html.
 
 
 
