@@ -45,7 +45,7 @@ outline-offset: 2px;
 
 ## Datalist
 
-`<input list="frameworks />
+`<input list="frameworks"/>
 <datalist id="frameworks">
 <option>optie1</option>
 <option>optie2</option>
@@ -53,7 +53,8 @@ outline-offset: 2px;
 <option>optie4</option>
 <option>optie5</option>
 </datalist>`
-
+`input{
+color-scheme: dark;`
 
 
 
