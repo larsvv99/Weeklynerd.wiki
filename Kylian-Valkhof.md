@@ -141,5 +141,8 @@ Handig om de summary een hover te geven om duidelijkheid te creëren dat er op g
 
 Heeft een klein beetje JS nodig om ze te tonen. Dialog is een nieuwe element in html.
 
+## Container queries
+Werken als media queries ipv hoe kijk breed is de browser, kijk je naar hoe breed is een component.
+
 
 
