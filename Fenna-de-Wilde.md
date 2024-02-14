@@ -43,3 +43,20 @@ Mensen met een visuele beperking moeten ook de tekst kunnen lezen, maar ook bijv
 
 * Lettergroottes
 Lettertype en met name het lettertype grootte is ook van belang hiervoor is het streven minimaal 16 px te gebruiken. Dit is vooral gunstig voor mensen met beperkt zicht.
+
+* Lijnlengtes
+Voor optimale leesbaarheid is een regelengte van 50 tot 75 tekens, inclusief spaties, ideaal. Dit voorkomt dat lezers verdwalen en maakt het comfortabel om van regel naar regel te gaan. Op groter schermen beperk je meestal de breedte van de regels.
+
+Hiervoor kan je de css unit ch gebruiken deze unit is gedefinieerd als de breedte van het karakter 0 van het font.
+
+* Alt tekst voor afbeeldingen
+Dit is essentieel belang voor mensen die geen afbeeldingen kunnen zien. Houd de beschrijving nauwkeurig.
+
+* Correcte semantiek
+Door de juiste semantische HTML-elementen te gebruiken om je inhoud te structureren, help je niet alleen screen readers bij het begrijpen van de opbouw en betekenis van je inhoud maar verminder je ook de behoeft aan overmatige Aria-attributen.
+
+* Wat kun je nog meer doen
+1. Skip to content button
+2. Prefers-reduced-motion
+3. Alle autoplay videos/carousels moeten gepauzeerd kunnen worden
+4. Zelf een screenreader gebruiken
