@@ -12,8 +12,8 @@ Programma's die ze gebruikt:
 * Framer motion
 
 Dingen die ze eigenlijk altijd doet:
-* Focus state voor keyboard gebruikers
-* Aria attributes
+### Focus state voor keyboard gebruikers
+### Aria attributes
 
 1. Aria-label: geeft een label of beschrijvende tekst voor elementen die geen zichtbaar label hebben. 
 
@@ -25,7 +25,7 @@ Dingen die ze eigenlijk altijd doet:
 
 5. Aria-atomic: deze gaat vaak gepaard met de aria-live.
 
-* Toegankelijke carousels
+### Toegankelijke carousels
 Dit is een van de lastigste en vervelendste dingen om toegankelijk te maken.
 
 1. Carousel container: moet een `role="region"` hebben of het semantische element section. Daarnaast moet het een `aria-roledescription="carousel `hebben en een `aria-labelledby` of `aria-label`. De screenreader output is nu: Security - carousel.
@@ -34,28 +34,28 @@ Dit is een van de lastigste en vervelendste dingen om toegankelijk te maken.
 
 3. Carousel controls: moet een role="group" hebben.
 
-* Focus guards
+### Focus guards
 Dit zorg ervoor dat gebruikers met een keyboard
 `<dialog></dialog>`
 
-* Kleurcontrast
+### Kleurcontrast
 Mensen met een visuele beperking moeten ook de tekst kunnen lezen, maar ook bijvoorbeeld met veel zonlicht. Hiervoor kan je Wai gebruiken iets dat de contrast niveau berekend, figma heeft ook een tool om te kijken hoe goed het contrast is. Ook in chrome devtools kun je het contrast bekijken. 
 
-* Lettergroottes
+### Lettergroottes
 Lettertype en met name het lettertype grootte is ook van belang hiervoor is het streven minimaal 16 px te gebruiken. Dit is vooral gunstig voor mensen met beperkt zicht.
 
-* Lijnlengtes
+### Lijnlengtes
 Voor optimale leesbaarheid is een regelengte van 50 tot 75 tekens, inclusief spaties, ideaal. Dit voorkomt dat lezers verdwalen en maakt het comfortabel om van regel naar regel te gaan. Op groter schermen beperk je meestal de breedte van de regels.
 
 Hiervoor kan je de css unit ch gebruiken deze unit is gedefinieerd als de breedte van het karakter 0 van het font.
 
-* Alt tekst voor afbeeldingen
+### Alt tekst voor afbeeldingen
 Dit is essentieel belang voor mensen die geen afbeeldingen kunnen zien. Houd de beschrijving nauwkeurig.
 
-* Correcte semantiek
+### Correcte semantiek
 Door de juiste semantische HTML-elementen te gebruiken om je inhoud te structureren, help je niet alleen screen readers bij het begrijpen van de opbouw en betekenis van je inhoud maar verminder je ook de behoeft aan overmatige Aria-attributen.
 
-* Wat kun je nog meer doen
+### Wat kun je nog meer doen
 1. Skip to content button
 2. Prefers-reduced-motion
 3. Alle autoplay videos/carousels moeten gepauzeerd kunnen worden
