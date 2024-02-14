@@ -1,4 +1,5 @@
 * Afgestudeerd bij CMD
+* Is creative developer
 * Werkt bij Noorst tech bedrijf
 
 ## Toegankelijkheid
