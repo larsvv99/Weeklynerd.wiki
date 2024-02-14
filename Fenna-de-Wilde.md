@@ -1,1 +1,45 @@
-# 
+* Afgestudeerd bij CMD
+* Werkt bij Noorst tech bedrijf
+
+## Toegankelijkheid
+
+Toegankelijkheid is een van de belangrijkste dingen is al die animaties die eigenlijk alle aandacht trekken zijn heel leuk, maar als de toegankelijkheid niet goed is kunnen sommige mensen het niet gebruiken.
+
+Programma's die ze gebruikt:
+* Nextjs + type script
+* Emotion CSS library
+* Sanity
+* Framer motion
+
+Dingen die ze eigenlijk altijd doet:
+* Focus state voor keyboard gebruikers
+* Aria attributes
+
+1. Aria-label: geeft een label of beschrijvende tekst voor elementen die geen zichtbaar label hebben. 
+
+2. Aria-controls: attribuut wordt gebruikt om een bedieningselement te koppelen aan het element dat het controleert. Hierdoor kunnen screenreaders de de verbinding begrijpen en meer context bieden aan gebruikers.
+
+3. Aria-expanded: attribuut geeft de status aan van een element dat kan worden uitgeklap en ingeklapt zoals een accordion, dropdown menu etc. Het schakelt tussen de twee states "true" en false".
+
+4. Aria-live: attribuut maakt dynamische wijzigingen mogelijk zonder de hele pagina te herladen. Voor mensen die kunnen zien, zijn deze updates direct zichtbaar. Deze kent 3 waardes: off, polite en assertive.
+
+5. Aria-atomic: deze gaat vaak gepaard met de aria-live.
+
+* Toegankelijke carousels
+Dit is een van de lastigste en vervelendste dingen om toegankelijk te maken.
+
+1. Carousel container: moet een `role="region"` hebben of het semantische element section. Daarnaast moet het een `aria-roledescription="carousel `hebben en een `aria-labelledby` of `aria-label`. De screenreader output is nu: Security - carousel.
+
+2. Carousel container slide: Vermijd het gebruik van li elements in slides.
+
+3. Carousel controls: moet een role="group" hebben.
+
+* Focus guards
+Dit zorg ervoor dat gebruikers met een keyboard
+`<dialog></dialog>`
+
+* Kleurcontrast
+Mensen met een visuele beperking moeten ook de tekst kunnen lezen, maar ook bijvoorbeeld met veel zonlicht. Hiervoor kan je Wai gebruiken iets dat de contrast niveau berekend, figma heeft ook een tool om te kijken hoe goed het contrast is. Ook in chrome devtools kun je het contrast bekijken. 
+
+* Lettergroottes
+Lettertype en met name het lettertype grootte is ook van belang hiervoor is het streven minimaal 16 px te gebruiken. Dit is vooral gunstig voor mensen met beperkt zicht.
