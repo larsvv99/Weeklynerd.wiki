@@ -84,7 +84,7 @@ scroll-behavior: smooth;
 `#mytarget{
 scroll-margin-top: 100px;}`
 
-om te zorgen dat je header niet boven een H-element komt bijvoorbeeld.
+Om te zorgen dat je header niet boven een H-element komt bijvoorbeeld.
 
 `#my-target:target{
 outline: 10px solid deeppink;
@@ -145,7 +145,11 @@ Heeft een klein beetje JS nodig om ze te tonen. Dialog is een nieuwe element in 
 Werken als media queries ipv hoe kijk breed is de browser, kijk je naar hoe breed is een component.
 
 ## Wat vond ik interessant?
+Wat interessant voor mij was om te zien was dat sommige code die je heel complex kan maken veel simpeler opgelost kan worden. Ook de twee zinnen, "The rule of least power" en "Choose the least powerful language suitable for a given purpose" triggeren mij om een zo simpel en effectief mogelijke code te schrijven. Ook vind ik de suggestie voor het kijken van Adam Argyle - oh snap! top, deze wil ik dan ook in de toekomst gaan bekijken. Wat mij nog meer heel nieuwsgierig maakte was het aantal termen en opties die ik nog niet kende in HTML & CSS. Daarbij gezegd hebbende dingen die ik al weet kunnen ook veranderen, daarom moet ik ervoor zorgen dat ik bij blijf en opnieuw moet blijven leren.
 
-## Wat ga ik hiermee doen?
+## Wat ga ik meenemen?
+* Proberen om "the least powerful language suitable for a given purpose" op mijn eigen code te betrekken.
+* Het leren van meer HTML & CSS elementen om eventuele JS te voorkomen.
+* Het vaker gebruiken en doorspitten van MDN om meer info in mij op te nemen.
 
 
