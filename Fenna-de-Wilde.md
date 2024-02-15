@@ -3,7 +3,6 @@
 * Werkt bij Noors tech bedrijf
 
 ## Toegankelijkheid
-
 Toegankelijkheid is een van de belangrijkste dingen is al die animaties die eigenlijk alle aandacht trekken zijn heel leuk, maar als de toegankelijkheid niet goed is kunnen sommige mensen het niet gebruiken.
 
 Programma's die ze gebruikt:
@@ -14,6 +13,7 @@ Programma's die ze gebruikt:
 
 Dingen die ze eigenlijk altijd doet:
 ### Focus state voor keyboard gebruikers
+
 ### Aria attributes
 
 1. Aria-label: geeft een label of beschrijvende tekst voor elementen die geen zichtbaar label hebben. 
@@ -54,10 +54,18 @@ Hiervoor kan je de css unit ch gebruiken deze unit is gedefinieerd als de breedt
 Dit is essentieel belang voor mensen die geen afbeeldingen kunnen zien. Houd de beschrijving nauwkeurig.
 
 ### Correcte semantiek
-Door de juiste semantische HTML-elementen te gebruiken om je inhoud te structureren, help je niet alleen screen readers bij het begrijpen van de opbouw en betekenis van je inhoud maar verminder je ook de behoeft aan overmatige Aria-attributen.
+Door de juiste semantische HTML-elementen te gebruiken om je inhoud te structureren, help je niet alleen screen readers bij het begrijpen van de opbouw en betekenis van je inhoud maar verminder je ook de behoefte aan overmatige Aria-attributen.
 
 ### Wat kun je nog meer doen
 1. Skip to content button
 2. Prefers-reduced-motion
 3. Alle autoplay videos/carousels moeten gepauzeerd kunnen worden
 4. Zelf een screenreader gebruiken
+
+## Wat vond ik interessant?
+Het begin was voor mij moeilijk te volgen. Ik snap het nut van de aria-labels wel alleen heb ik nog geen idee hoe te implementeren of welke te gebruiken. Toegankelijkheid was het onderwerp van deze Weeklynerd maakt iets in mij los. Dat heb ik van het begin van deze opleiding al een keer gehad. Ik vind het belangrijk dat een site toegankelijk is voor iedereen. Sommige van deze regels zijn een beetje verwaterd sinds ik weer een tijd uit de code ben, maar ik wil ze graag weer gaan oppakken. Misschien is een standaard Trello afvink lijst hier wel een handig hulpmiddel bij.
+
+## Wat ga ik meenemen?
+* Een trellobord aanmaken wanneer ik een site begin met alle toegankelijkheid regels daarin zodat ik deze kan afvinken.
+* Verdiepen in de Aria-labels het hoe het precies in zijn werk gaat.
+* Toekomstige sites voor iedereen toegankelijk maken.
