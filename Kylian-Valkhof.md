@@ -144,5 +144,8 @@ Heeft een klein beetje JS nodig om ze te tonen. Dialog is een nieuwe element in 
 ## Container queries
 Werken als media queries ipv hoe kijk breed is de browser, kijk je naar hoe breed is een component.
 
+## Wat vond ik interessant?
+
+## Wat ga ik hiermee doen?
 
 
