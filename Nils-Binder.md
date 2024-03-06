@@ -25,5 +25,55 @@ width: min(100% - 3rem, 75rem);
 margin-inline: auto;
 }`
 
+## Figma
+Figma is een hele handige tool om websites in te designen veel van de aspecten komen overeen met die in css.
+Photoshop is hier minder voor geschikt.
+
+## Units
+* px
+* %
+* rem
+
+### CSS-Units
+* px
+* %
+* rem
+* ch
+* ex
+* em
+
+### Viewport-Units
+* vw
+* vi
+* vh
+* vb
+* vmin
+* vmax
+* lvh
+* lvb
+* lvw
+* lvi
+* svh
+* svb
+* svw
+* svi
+* dvh
+* dvb
+* dvw
+* dvi
+* lvmin
+* svmin
+* dvmin
+* lvmax
+* svmax
+* dvmax
+
+* cqw
+* cqi
+* cqh
+* cqb
+* cqmin
+* cqmax
+
 
 
