@@ -65,6 +65,10 @@ Thinking
 * analytical thinking (zooming in)
 * systems thinking (zooming out)
 
+Articles: a dao of web design and responsive web design [Ethan marcotte]
+
+
+
 
 
 
