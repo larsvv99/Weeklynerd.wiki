@@ -14,7 +14,7 @@ Write the code what to do.
 ### Declarative programming
 Not step by step instructions, but specify the output.
 
-### how does this work for the world wide web
+### How does this work for the world wide web
 * HTML is a declarative language (structuring documents)
 * CSS is a declarative language (Giving suggestions for the web browser)
 * JS is Imperative language (Lots of things to do with but it comes with a cost)
@@ -43,6 +43,28 @@ But you can also give to much control to the user so you can set borders like th
 padding-inline-start: 1rem;`
 
 Site: utopia.fyi
+
+With these you can take a bit of control back by setting boundaries:
+* calc()
+* clamp()
+* min() and max()
+* fit-content
+* min-content and maxcontent()
+* repeat()
+* minmax()
+
+Site: buildexcellentwebsite.es
+
+## Is declarative design > imperative?
+It depends, on what:
+* culture 
+* design systems
+* The medium
+
+Thinking
+* analytical thinking (zooming in)
+* systems thinking (zooming out)
+
 
 
 
