@@ -68,6 +68,16 @@ Maak hier een balans in op
 
 ### De vibe
 
+* Vroeg vertrekken op vrijdag
+* Leuke collega's en mentoren
+* Leuke uitjes
+* 
+* 
+
+Tafeltennis tafel is geen voordeel voor je
+
+
+
 
 
 
