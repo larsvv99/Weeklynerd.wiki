@@ -76,6 +76,12 @@ Maak hier een balans in op
 
 Tafeltennis tafel is geen voordeel voor je
 
+Conclusie
+* Bespreek voordelen met je klasgenoten
+* Doe je eigen onderzoek
+* Het oke om nee te zeggen een bedrijf
+* Haal plezier uit je baan en wordt gewaardeerd voor wat je doet
+
 
 
 
