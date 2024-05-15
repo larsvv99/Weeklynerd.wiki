@@ -51,4 +51,18 @@ Belangrijk om op de hoogte te blijven van de veranderingen in het landschap.
 * Gebruik het internet / solliciteer bij banen
 * Bereken je maandelijkse kosten 
 
+Nonchalant onderhandelen wanneer je in een luxe positie(een baan hebt).
+
+Voordelen naast je salaris
+* Reiskosten vergoeding
+* Vakantiegeld
+* Pensioen opbouwen
+* Ontwikkelingsbudget
+* Bonussen
+* Winstpremie
+* Aandelen
+* Flexibel budget
+* Lease auto
+
+
 
