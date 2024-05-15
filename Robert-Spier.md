@@ -1,0 +1,51 @@
+_Creative technologist voor Digital Factory team bij Deloitte NL_
+_Mediavormgeving Roc
+_CMD Hva
+_Information Systems Uva
+
+* Hij doet Front-end development
+* Onderzoek naar emerging technologies voornamelijk ai
+* Doet kwalitatief onderzoek
+* Managet en herkent stakeholders
+* Super creatieve oplossingen creëren voor obscure problemen
+
+## Wat ga je doen na CMD?
+code de hele dag schrijven
+praten met stakeholders en klanten
+(UX) Onderzoek doen 
+
+Blijf je bij je stage
+Ga je op zoek naar een baan?
+Ergens exotisch opzoeken
+
+## Wat neem je mee bij het zoeken van een baan?
+
+### Landschap
+* Inflatie
+* Baan rollen
+* Flexibiliteit
+* Cultuur
+
+Belangrijk om op de hoogte te blijven van de veranderingen in het landschap.
+* Leer de basis
+* Blijf nieuwsgierig
+* Blijf geïnformeerd
+* Blijf het leuk vinden
+
+### The stack
+"Je kan alles leren wanneer je de basis weet"
+
+**Meest gebruikte talen**
+* NodeJs
+* React
+* jQuery(!)
+* Express
+* Angular
+* Vue
+
+### Het geld
+* Discussieer met elkaar
+* Gebruik het internet / solliciteer bij banen
+* Bereken je maandelijkse kosten 
+
+
