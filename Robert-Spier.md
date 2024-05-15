@@ -1,7 +1,10 @@
 _Creative technologist voor Digital Factory team bij Deloitte NL_
-_Mediavormgeving Roc
-_CMD Hva
-_Information Systems Uva
+
+_Mediavormgeving Roc_
+
+_CMD Hva_
+
+_Information Systems Uva_
 
 * Hij doet Front-end development
 * Onderzoek naar emerging technologies voornamelijk ai
