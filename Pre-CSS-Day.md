@@ -22,6 +22,7 @@ Voeg wel een fallback toe in je code voor het geval dat mensen een computer gebr
 view-transition-name: root;
 }
 
+### lagen
 ::view-transition bestaat uit meerdere lagen waaronder 
 
 ::view-transition
@@ -54,11 +55,12 @@ Als je voor meerdere elementen wilt gebruiken kan je de view-transition-class: b
 ## View transitions voor multi-page application.
 Dit werkt alleen in chrome
 
-Er zijn twee voorwaarden
+### Er zijn twee voorwaarden
 De origin van de sites moet gelijk zijn.
-
 Zo kan je wel van hallo.nl naar hallo.nl/login gaan maar niet van hallo.nl naar login.hallo.nl gaan.
 
+
+### Pagereveal en pageswap
 Ook heb je twee verschillende manieren van het gebruiken van deze multi page transitions: pageswap event en pagereveal event. 
 
 
