@@ -59,7 +59,6 @@ Dit werkt alleen in chrome
 De origin van de sites moet gelijk zijn.
 Zo kan je wel van hallo.nl naar hallo.nl/login gaan maar niet van hallo.nl naar login.hallo.nl gaan.
 
-
 ### Pagereveal en pageswap
 Ook heb je twee verschillende manieren van het gebruiken van deze multi page transitions: pageswap event en pagereveal event. 
 
