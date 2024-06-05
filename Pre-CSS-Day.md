@@ -66,6 +66,7 @@ Ook heb je twee verschillende manieren van het gebruiken van deze multi page tra
 
 ## Infinite loops door extrinsic en intrinsic sizing.
 
+Containers kunnen alleen de grootte lezen van hun bovenliggende container.
 
 
 
