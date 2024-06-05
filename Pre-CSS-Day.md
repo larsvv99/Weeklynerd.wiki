@@ -68,5 +68,8 @@ Ook heb je twee verschillende manieren van het gebruiken van deze multi page tra
 
 Containers kunnen alleen de grootte lezen van hun bovenliggende container.
 
+state queries komen er misschien ook aan hiermee kun je de status van een container gebruiken.
+
+
 
 
