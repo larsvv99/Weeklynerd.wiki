@@ -62,4 +62,10 @@ Zo kan je wel van hallo.nl naar hallo.nl/login gaan maar niet van hallo.nl naar 
 ### Pagereveal en pageswap
 Ook heb je twee verschillende manieren van het gebruiken van deze multi page transitions: pageswap event en pagereveal event. 
 
+# Miriam Suzanne - CSS Containers. What doe they know?
+
+## Infinite loops door extrinsic en intrinsic sizing.
+
+
+
 
