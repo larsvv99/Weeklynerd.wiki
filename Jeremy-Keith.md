@@ -1,4 +1,4 @@
-# Declarative design
+# Declarative design vs imperative design
 
 ## Music
 
